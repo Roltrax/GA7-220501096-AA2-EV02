@@ -1,7 +1,7 @@
 <%-- 
     Document   : index
     Created on : 25/11/2025, 9:46:35 a. m.
-    Author     : DEWIN
+    Author     : JORGE
 --%>
 
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>

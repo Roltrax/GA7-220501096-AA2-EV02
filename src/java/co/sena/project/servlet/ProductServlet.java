@@ -6,7 +6,7 @@ package co.sena.project.servlet;
 
 /**
  *
- * @author DEWIN
+ * @author JORGE
  */
 import co.sena.project.model.Product;
 import jakarta.servlet.ServletException;

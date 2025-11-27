@@ -6,7 +6,7 @@ package co.sena.project.model;
 
 /**
  *
- * @author DEWIN
+ * @author JORGE
  */
 import java.io.Serializable;
 
